@@ -1,0 +1,58 @@
+sn <- seq(20)
+totalStudent <- length(sn)
+gender <- sample(c("Male", "Female"), totalStudent, replace = T)
+heights <- round(runif(totalStudent, 1.65, 2), 2)
+weights <- round(runif(totalStudent, 50, 90), 1)
+cgpa <- round(runif(totalStudent, 1.3, 5), 2)
+ages <- round(runif(totalStudent, 16, 50))
+uni <- sample(c("OAU", "FUTA", "AAUA", "UniLag", "FUTO"), totalStudent, replace = T)
+
+
+studentData = cbind(sn, gender, heights, weights, cgpa, ages, uni)
+show(studentData)
+
+
+
+print('FOR AGE =================================================================')
+print(paste('Mean AGE = ',mean(ages)))
+print(paste('Median Age = ',median(ages)))
+print(paste('Variance = ',var(ages)))
+print(paste('Standard Deviation = ', sd(ages)))
+print(paste('Maximum Value = ', max(ages)))
+print(paste('Minimum Value = ',min(ages)))
+print(paste('Range = ', range(ages)))
+print(paste('Quantile = ', quantile(ages)))
+print(paste('Serial No Max = ', which.max(ages)))
+print(paste('Serial No Min = ', which.min(ages)))
+print(paste('Summary = ', summary(ages)))
+
+print('FOR Height =================================================================')
+print(paste('Mean Height = ',mean(heights)))
+print(paste('Median Height = ',median(heights)))
+print(paste('Variance = ',var(heights)))
+print(paste('Standard Deviation = ', sd(heights)))
+print(paste('Maximum Value = ', max(heights)))
+print(paste('Minimum Value = ',min(heights)))
+print(paste('Range = ', range(heights)))
+print(paste('Quantile = ', quantile(heights)))
+print(paste('Serial No Max = ', which.max(heights)))
+print(paste('Serial No Min = ', which.min(heights)))
+print(paste('Summary = ', summary(heights)))
+
+print('FOR Weight =================================================================')
+print(paste('Mean Weight = ',mean(weights)))
+print(paste('Median Weight = ',median(weights)))
+print(paste('Variance = ',var(weights)))
+print(paste('Standard Deviation = ', sd(weights)))
+print(paste('Maximum Value = ', max(weights)))
+print(paste('Minimum Value = ',min(weights)))
+print(paste('Range = ', range(weights)))
+print(paste('Quantile = ', quantile(weights)))
+print(paste('Serial No Max = ', which.max(weights)))
+print(paste('Serial No Min = ', which.min(weights)))
+print(paste('Summary = ', summary(weights)))
+
+print(paste('Corellation of weight and height = ', cor(as.numeric(studentData[, "heights"]), as.numeric(studentData[, "weights"]))))
+print(paste('Corellation of height and weight = ', cor(as.numeric(studentData[, "weights"]), as.numeric(studentData[, "heights"]))))
+
+

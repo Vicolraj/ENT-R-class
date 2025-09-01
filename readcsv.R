@@ -1,0 +1,6 @@
+gpa <- c(2.60, 3.40, 3.60, 3.20, 3.50, 2.90)
+mIncome = c(1100, 1400, 1800, 1300, 1600, 1200)
+correlation <- cor(gpa, mIncome)
+regre <- lm(gpa ~ mIncome)
+print(paste('The corellation of GPA and Monthly Income = ', correlation))
+print(paste('The Regression of GPA and Monthly Income = ', regre))

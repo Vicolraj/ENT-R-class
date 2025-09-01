@@ -1,0 +1,49 @@
+variables
+
+we have number, character
+
+
+seq() function
+
+seq(start, stops) generates numbers from start to stops
+
+seq can be use to generates different types of numbers.
+
+seq(start, stop, jump )
+eg (1, 20, 2) will generate 1 3 5 ......
+============================
+
+to assign variable
+number = 5 is same as number <- 5 the both are accepted
+
+
+cbind(var1, var2, var4) concatinates or join all the var1 2 and 4
+
+======================
+rep function
+
+rep(what to be repeated, number of times to be repeated)
+
+
+===========================
+sample funtion
+
+sample(start, stop, number of random number to be generated from the start and stops)
+
+===================================
+
+rnorm funtion
+
+
+rnorm (1000, 3, 25) this will generate 1000 number where the mean will be 3 and the sd will be 25
+
+
+============================================
+
+runif funtion
+
+runif(10, min = 7, max = 17)
+
+=============================
+
+round(variable, number of digits after decimal) helps to return a whole number instead of decimal
